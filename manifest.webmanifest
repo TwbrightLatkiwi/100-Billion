@@ -1,0 +1,25 @@
+{
+  "name": "1000亿分之一",
+  "short_name": "1000亿分之一",
+  "description": "拆开卡包，邂逅人类历史上的一千亿分之一。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#efeee9",
+  "theme_color": "#efeee9",
+  "icons": [
+    {
+      "src": "./icons/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
